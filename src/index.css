@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* 주 포인트 - 오렌지 */
+  --color-primary: #FF6B35;
+  --color-primary-light: #FF8F65;
+  --color-primary-dark: #E55A25;
+
+  /* 보조 포인트 - 민트 */
+  --color-secondary: #4ECDC4;
+  --color-secondary-light: #7DDDD6;
+  --color-secondary-dark: #3ABDB4;
+
+  /* 텍스트 */
+  --color-dark: #1A1A2E;
+
+  /* 배경 */
+  --color-surface: #F8F9FA;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #FFFFFF;
+  color: #1A1A2E;
+  font-family: 'Pretendard', 'Noto Sans KR', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}

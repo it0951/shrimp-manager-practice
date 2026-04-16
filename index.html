@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="나의 로드 사이클링 스타일을 MBTI로 알아보세요. 12문항으로 분석하는 16가지 라이딩 유형 테스트" />
+    <!-- OG 태그 -->
+    <meta property="og:title" content="로드 사이클 MBTI" />
+    <meta property="og:description" content="나의 로드 사이클링 스타일은? 12문항으로 알아보는 16가지 라이딩 유형" />
+    <meta property="og:type" content="website" />
+    <title>로드 사이클 MBTI</title>
+    <!-- 카카오 JavaScript SDK v2 -->
+    <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js"
+      integrity="sha384-TiCUE00h649CAMonG018J2ujOgDKW/kVWlChEuu4jK2vxfAAD0eZxzCKakxg55G4"
+      crossorigin="anonymous"></script>
+    <script>
+      // 카카오 SDK 초기화 — 실제 앱 키로 교체 필요
+      window.addEventListener('DOMContentLoaded', function () {
+        if (window.Kakao && !window.Kakao.isInitialized()) {
+          window.Kakao.init('YOUR_KAKAO_APP_KEY');
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
